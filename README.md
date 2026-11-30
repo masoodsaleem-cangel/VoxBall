@@ -3,7 +3,7 @@
 *Turning spoken words into motion.*
 
 <p align="center">
-  <img src="./git_preview.png" alt="VoxBall Preview" width="650">
+  <img src="./VoxBall/git_preview.png" alt="VoxBall Preview" width="650">
 </p>
 
 ## The Idea
