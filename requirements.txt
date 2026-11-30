@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+groq>=0.30,<2
+langchain-groq>=0.3,<2
+langchain-core>=0.3,<2
+python-dotenv>=1.0,<2
+gunicorn>=23,<25; platform_system != "Windows"

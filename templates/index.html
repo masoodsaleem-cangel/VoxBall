@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>VoxBall</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <div class="topline"><span class="brand">vox<span>ball</span></span><span class="pill"><i></i> GROQ × LANGCHAIN</span></div>
+    <section class="arena" aria-label="Ball movement area">
+      <div class="crosshair"></div>
+      <span class="axis up">↑</span><span class="axis down">↓</span><span class="axis left">←</span><span class="axis right">→</span>
+      <div class="position" id="position"><div class="ball" id="ball"></div></div>
+      <div class="coords" id="coords">X 50 · Y 50</div>
+      <button class="reset" id="reset" aria-label="Reset ball to center" title="Reset ball">↺</button>
+    </section>
+    <div class="controls">
+      <button class="mic" id="mic" aria-label="Start recording" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>
+      </button>
+      <p id="status" role="status">Tap to speak</p>
+      <div class="result" aria-live="polite"><span id="transcript" dir="auto">Try “move to the right”</span><span id="action">IDLE</span></div>
+    </div>
+    <form id="text-form" class="text-form"><input id="command" autocomplete="off" maxlength="400" placeholder="Or type a command…" aria-label="Type a command"><button type="submit" aria-label="Send command">↗</button></form>
+    <p class="hint">English · اردو · Roman Urdu</p>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
